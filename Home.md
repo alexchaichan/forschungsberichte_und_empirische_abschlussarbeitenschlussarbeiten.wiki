@@ -1,1 +1,1 @@
-[](files/bild_1.png "test")
+[[images/bild_1.png|ALT TEXT]]
