@@ -1,1 +1,0 @@
-Welcome to the forschungsberichte_und_empirische_abschlussarbeitenschlussarbeiten wiki!
