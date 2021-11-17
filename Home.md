@@ -1,1 +1,7 @@
-Welcome to the forschungsberichte_und_empirische_abschlussarbeitenschlussarbeiten wiki!
+[[images/bild_1.png|ALT TEXT]]
+
+
+[[images/bild_2.png|ALT TEXT]]
+
+
+[[images/bild_3.png|ALT TEXT]]
