@@ -1,1 +1,1 @@
-[](files/bild_1.png)
+[](bild_1.png)
